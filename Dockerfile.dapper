@@ -13,7 +13,7 @@ ENV ARTIFACTS /usr/src
 WORKDIR ${DAPPER_SOURCE}
 
 # Buildroot used for amd64 and arm64
-ENV BUILDROOT_VERSION 2025.02.18
+ENV BUILDROOT_VERSION 2025.02.21
 # Buildroot used for riscv64 and loong64: 2025.02 has no LoongArch support
 ENV BUILDROOT_VERSION_NEW_ARCHS 2026.02.3
 RUN cd ${ARTIFACTS} && \
